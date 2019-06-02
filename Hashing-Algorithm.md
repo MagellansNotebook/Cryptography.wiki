@@ -110,7 +110,7 @@ Combine the result with the 5 variables using AND, OR and XOR logic function.
 
 _output_
 
-result = 'Password' hash = 'de5d968a534a4a28c614dd71e'
+result = 'Password' hash = 'c391c6fe1e127da7e8f7f7394117f368'
 
 The steps show the basic process of hashing a string value. Other hashing application/hardware has more complex process and iteration. Hashing is mainly used for security purposes like digital signature and other form of authentication. 
 
