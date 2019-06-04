@@ -28,7 +28,7 @@ input = 'Password', P = 80, a = 97, s = 115, s = 115, w = 119, o = 111, r = 114,
 
 **Step 3: Convert to Binary**
 
-_outpu_
+_output_
 
 input = 'Password', P = 1010000, a = 1100001, s = 1110011, s = 1110011, w = 1110111, o = 1101111, r = 1110010, d = 1100100
 
