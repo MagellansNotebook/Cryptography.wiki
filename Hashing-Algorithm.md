@@ -16,7 +16,7 @@ var3 = '01010101011100000111111010101101'
 
 var4 = '11100000111111101010101111100011'
 
-These variables will be use to combine with the input string. The variables will results in a more complex outcome.
+These variables will be use to combine with the input string. The variables will help create much more random outcome.
 
 **Step 2: Convert to ASCII**
 
